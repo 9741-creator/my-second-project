@@ -1,0 +1,5 @@
+victim name: varshitha
+blood group: A+ve
+DNA: not matched with any crime record
+Detected blood sample 2: O+ve
+DNA: matched with crime record: name: Thanvi

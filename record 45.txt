@@ -1,0 +1,5 @@
+victim name: kanaka
+blood group: o+ve
+DNA: not matched with any crime record
+Detected blood sample 2: A+ve
+DNA: matched with crime record: name: kusuma
